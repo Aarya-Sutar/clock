@@ -1,0 +1,18 @@
+body{
+    background-image: url(wallpapersden.com_pyramid-minimal-landscape_1920x1080.jpg);
+    font-family: monospace;
+    background-size: cover;    
+}
+#clock-container{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+#clock{
+    color: white;
+    font-size: 6rem;
+    font-weight: bold;
+    backdrop-filter: blur(5px);
+    border-radius: 20px;
+}
